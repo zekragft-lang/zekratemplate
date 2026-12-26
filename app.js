@@ -52,7 +52,7 @@ $('#gateForm').onsubmit = e => {
   e.preventDefault();
   const p = norm($('#pw').value), len = p.join('').length;
   if ((p.length === 3 || p.length === 1) && len >= 4 && len <= 8) { $('#pw').blur(); $('#gate').classList.add('gone'); document.body.classList.remove('locked'); scrollTo(0, 0); }
-  else { const f = $('#gateForm'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake'); $('#pwErr').textContent = 'اكتب تاريخ: يوم / شهر / سنة 🙈'; }
+  else { const f = $('#gateForm'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake'); $('#pwErr').textContent = 'اكتب تاريخ: يوم . شهر . سنة 🙈'; }
 };
 
 /* ---------- letter ---------- */
