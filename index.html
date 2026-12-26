@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>لحبيبي ♥</title>
+<meta name="theme-color" content="#2a0309">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="icon" href="assets/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="bg"></div>
+<div id="hearts" aria-hidden="true"></div>
+
+<section id="gate">
+  <img class="fl tr" src="assets/flower-top.webp" alt="">
+  <img class="fl bl" src="assets/flower-bottom.webp" alt="">
+  <form id="gateForm" class="glass">
+    <div class="gheart"></div>
+    <h1>الحتة دي ليك إنت بس</h1>
+    <p id="hint"></p>
+    <input id="pw" inputmode="numeric" autocomplete="off" placeholder="يوم / شهر / سنة" dir="ltr" aria-label="كلمة السر">
+    <button class="btn">افتح</button>
+    <p id="pwErr" role="alert"></p>
+  </form>
+</section>
+
+<main>
+<section id="s-letter" class="screen">
+  <img class="fl tr" src="assets/flower-top.webp" alt="">
+  <img class="fl bl" src="assets/flower-bottom.webp" alt="">
+  <p class="kicker">وصلك جواب</p>
+  <div id="env">
+    <div class="back"></div>
+    <div class="peek"></div>
+    <img class="pocket" src="assets/pocket.webp" alt="">
+    <img class="closed" src="assets/envelope.webp" alt="">
+    <div class="flap"></div>
+    <button id="seal" aria-label="افتح الجواب"><img src="assets/seal.webp" alt=""></button>
+  </div>
+  <p id="tapHint" class="pulse">دوس على الختم</p>
+  <article id="paper" hidden>
+    <div id="letterText"></div>
+    <button class="btn" id="go">لسه في مفاجآت… كمّل</button>
+  </article>
+</section>
+
+<div id="rest" hidden>
+<section id="s-video">
+  <h2 id="videoTitle"></h2>
+  <p class="sub">طفّي النور وعلّي الصوت</p>
+  <div class="cinema">
+    <video id="video" playsinline controls preload="metadata" poster="assets/poster.jpg"></video>
+    <div class="curtain r"></div><div class="curtain l"></div>
+    <button class="btn" id="openCurtain">ارفع الستارة</button>
+  </div>
+</section>
+
+<section id="s-reel">
+  <h2>لفّة ذكرياتنا</h2>
+  <p class="sub">اسحب القرص، أو دوس عليه، وهيلف</p>
+  <div class="viewer"><img id="big" alt="صورة لينا"></div>
+  <div class="reelbox"><div id="reel"><i class="hub"></i></div><span class="arrow">▲</span></div>
+</section>
+
+<section id="s-vinyl">
+  <h2 id="songTitle"></h2>
+  <p class="sub">دوس على الأسطوانة</p>
+  <div class="vinyl">
+    <div class="slot s1"></div><div class="slot s2"></div><div class="slot s3"></div>
+    <img class="art" src="assets/vinyl.webp" alt="">
+    <button id="disc" aria-label="تشغيل أو إيقاف الأغنية">▶</button>
+  </div>
+</section>
+
+<section id="s-line">
+  <h2>حبل الذكريات</h2>
+  <p class="sub">دوس على أي صورة تكبر</p>
+  <div id="lines"></div>
+</section>
+
+<section id="s-film">
+  <div class="film a"><div class="run"></div></div>
+  <div class="film b"><div class="run"></div></div>
+</section>
+
+<section id="s-heart">
+  <h2>كل صورة حتة من قلبي</h2>
+  <div id="mosaic"></div>
+</section>
+
+<section id="s-count">
+  <h2>من يوم ما بقينا سوا</h2>
+  <div id="pick" class="glass" hidden><p>اختار يوم جوازنا لو فاكره 😏</p><input type="date" id="wdate" aria-label="يوم جوازنا"></div>
+  <div id="counter">
+    <div class="days"><b id="cd">0</b><span>يوم</span></div>
+    <div class="hms"><div><b id="ch">0</b><span>ساعة</span></div><div><b id="cm">0</b><span>دقيقة</span></div><div><b id="cs">0</b><span>ثانية</span></div></div>
+    <p class="sub">وكل ثانية فيهم بحبك أكتر</p>
+  </div>
+</section>
+
+<section id="s-why">
+  <h2>بحبك ليه؟</h2>
+  <p class="sub">كل قلب جواه سبب، دوس عليهم كلهم</p>
+  <div id="reasons"></div>
+  <p id="reasonText" class="glass" aria-live="polite">اختار قلب ♥</p>
+</section>
+
+<section id="s-when">
+  <h2>افتح لما…</h2>
+  <p class="sub">ظروف صغيرة مستنياك لوقتها</p>
+  <div id="whens"></div>
+</section>
+
+<section id="s-coupons">
+  <h2>كوبونات حب</h2>
+  <p class="sub">صالحة طول العمر، ومفيش استرجاع</p>
+  <div id="coupons"></div>
+</section>
+
+<section id="s-game">
+  <h2>وقت اللعب</h2>
+  <div class="tabs"><button data-g="mem" class="on">افتكر الصور</button><button data-g="catch">لمّ القلوب</button></div>
+  <div id="g-mem" class="glass game">
+    <p><span id="moves">0</span> محاولة</p>
+    <div id="mem"></div>
+    <button class="btn ghost" id="memNew">العب من الأول</button>
+  </div>
+  <div id="g-catch" class="glass game" hidden>
+    <p>اجمع ١٥ قلب قبل ما الوقت يخلص · <span id="score">0</span> ♥ · <span id="time">25</span> ثانية</p>
+    <div id="field"><div id="basket">🧺</div></div>
+    <button class="btn ghost" id="catchStart">ابدأ</button>
+  </div>
+</section>
+
+<section id="s-wish">
+  <h2>أمنيات ٢٠٢٧</h2>
+  <p class="sub">إحنا ورحيم. علّم على اللي يتحقق</p>
+  <div class="paperbox">
+    <ul id="wishes"></ul>
+    <form id="wishForm"><input id="wishIn" placeholder="اكتب أمنية كمان…" aria-label="أمنية جديدة"><button class="btn">ضيف</button></form>
+    <p id="wishCount"></p>
+  </div>
+</section>
+
+<section id="s-ask" class="screen">
+  <p class="kicker">سؤال أخير… وفكّر كويس</p>
+  <h2 id="question" class="huge"></h2>
+  <div class="choices"><button class="btn" id="yes">موافق ♥</button><button class="btn ghost" id="no">لأ</button></div>
+</section>
+
+<section id="s-gift" class="screen" hidden>
+  <p class="kicker" id="giftHint">عشان قلت أيوه… ليك هدية</p>
+  <button id="gift" aria-label="افتح الهدية"><span class="lid"></span><span class="box"></span></button>
+  <div id="final" hidden>
+    <img class="ring" alt="">
+    <p id="finalLetter"></p>
+    <p class="bye">كل سنة وإنت حبيبي · ٢٠٢٧</p>
+    <button class="btn ghost" id="install">ثبّت موقعنا على موبايلك</button>
+  </div>
+</section>
+</div>
+</main>
+
+<button id="music" hidden aria-label="الأغنية">♫</button>
+<div id="found" hidden>♥ <span>0</span>/5</div>
+<audio id="song" loop preload="auto"></audio>
+<div id="modal" hidden><div class="card"><button class="x" aria-label="إغلاق">×</button><div class="in"></div></div></div>
+<div id="toast" role="status"></div>
+<script src="content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
